@@ -16,6 +16,9 @@ features in low dimensions:
 images: color intensity, symmetry
 rest from tabular data
 
+https://www.kaggle.com/ulrich07/osic-multiple-quantile-regression-starter
+https://www.kaggle.com/carlossouza/end-to-end-model-ct-scans-tabular
+
 
 CNN: 2 layers: 1 layer extract features from autoencoder from images; layer 2 extract tabular features: 
 combine extracted features from both and then predict
