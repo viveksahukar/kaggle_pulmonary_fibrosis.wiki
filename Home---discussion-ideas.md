@@ -15,3 +15,10 @@ relate
 features in low dimensions:
 images: color intensity, symmetry
 rest from tabular data
+
+
+CNN: 2 layers: 1 layer extract features from autoencoder from images; layer 2 extract tabular features: 
+combine extracted features from both and then predict
+
+TIME SERIES MODEL: Week 0 : image features ; other weeks: tabular features; 
+fit time series model and do gap filling or prediction
