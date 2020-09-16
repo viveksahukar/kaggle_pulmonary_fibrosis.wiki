@@ -19,6 +19,8 @@ rest from tabular data
 https://www.kaggle.com/ulrich07/osic-multiple-quantile-regression-starter 
 
 https://www.kaggle.com/carlossouza/end-to-end-model-ct-scans-tabular 
+for auto encoder training we can start from:
+https://www.kaggle.com/carlossouza/osic-autoencoder-training
 
 
 CNN: 2 layers: 1 layer extract features from autoencoder from images; layer 2 extract tabular features: 
