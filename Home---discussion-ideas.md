@@ -28,3 +28,6 @@ combine extracted features from both and then predict
 
 TIME SERIES MODEL: Week 0 : image features ; other weeks: tabular features; 
 fit time series model and do gap filling or prediction
+
+Questions - RG
+-should we include the scenario where their is no dicom data from a test patient? 
