@@ -31,3 +31,4 @@ fit time series model and do gap filling or prediction
 
 Questions - RG
 -should we include the scenario where their is no dicom data from a test patient? 
+-separate model for each patient (time series analysis: prediction for single patient and keep in mind the correlation among other patients)
