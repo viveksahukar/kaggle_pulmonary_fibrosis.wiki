@@ -24,6 +24,7 @@ https://www.kaggle.com/carlossouza/osic-autoencoder-training
 
 
 CNN: 2 layers: 1 layer extract features from autoencoder from images; layer 2 extract tabular features: 
+segmentation models
 combine extracted features from both and then predict
 
 TIME SERIES MODEL: Week 0 : image features ; other weeks: tabular features; 
