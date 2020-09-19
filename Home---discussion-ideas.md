@@ -30,5 +30,6 @@ TIME SERIES MODEL: Week 0 : image features ; other weeks: tabular features;
 fit time series model and do gap filling or prediction
 
 Questions - RG
--should we include the scenario where their is no dicom data from a test patient? 
--separate model for each patient (time series analysis: prediction for single patient and keep in mind the correlation among other patients)
+* should we include the scenario where their is no dicom data from a test patient? 
+* separate model for each patient (time series analysis: prediction for single patient and keep in mind the correlation among other patients)
+* error b/w predicted and given FVC and use that diff. to scale the predicted values
